@@ -1,0 +1,29 @@
+name: SahelVTU
+options:
+  bundleIdPrefix: com.sahelvtu
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  SahelVTU:
+    type: application
+    platform: iOS
+    sources: [SahelVTU]
+    info:
+      path: SahelVTU/Info.plist
+      properties:
+        CFBundleDisplayName: Sahel VTU
+        CFBundleShortVersionString: "1.1"
+        CFBundleVersion: "1"
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sahelvtu.app
+        MARKETING_VERSION: "1.1"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGNING_ALLOWED: "NO"
